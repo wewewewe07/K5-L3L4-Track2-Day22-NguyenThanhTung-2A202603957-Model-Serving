@@ -1,6 +1,6 @@
 {
- "max_mean_kld": null,
- "min_same_top_pct": null,
- "max_vi_drop_pts": null,
- "why": ""
+    "max_mean_kld": 0.05,
+    "min_same_top_pct": 90,
+    "max_vi_drop_pts": 5,
+    "why": "Trợ lý vận hành LogiX cần trích xuất chính xác biển số, mã đơn và tính toán thời gian/tải trọng nên chỉ chấp nhận tụt tối đa 5 điểm % trên bộ task tiếng Việt (~1.5/30 câu), giữ top-1 trùng >= 90% và mean KLD <= 0.05."
 }
